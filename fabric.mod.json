@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "unullmod",
+  "version": "${version}",
+  "name": "Null Mod",
+  "description": "Totem of Null, Null Fishing Rod, Null Sculk and a menu on the I key.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.nullmod.NullMod"],
+    "client": ["com.example.nullmod.NullModClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
